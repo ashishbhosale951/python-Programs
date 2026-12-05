@@ -18,7 +18,7 @@ if percentage >= 75:
     print("Grade: Distinction")
 elif percentage >= 60:
     print("Grade: First Class")
- percentage >= 40:
+elif percentage >= 40:
     print("Grade: Pass")
 else:
     print("Grade: Fail")
