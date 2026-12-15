@@ -1,0 +1,23 @@
+def is_palindrome(num):
+    original = num
+    reverse = 0
+
+     num > 0:
+        digit = num % 10
+        reverse = reverse * 10 + digit
+        num = num // 10
+
+    return original == reverse
+
+
+def main():
+    num = 121
+
+    if is_palindrome(num):
+        print(num, "is a Palindrome Number")
+    else:
+        print(num, "is not a Palindrome Number")
+
+
+if __name__ == "__main__":
+    main()
