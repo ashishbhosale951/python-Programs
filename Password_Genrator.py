@@ -10,7 +10,7 @@ def generate_password(length):
     for i in range(length):
         password += random.choice(characters)
 
-     password
+    return password
 
 
 def main():
